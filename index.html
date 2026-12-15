@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello World</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --text: #1c2128;
+      --muted: #5c6770;
+      --accent: #0b6e4f;
+      --line: #e2e6ea;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101418;
+        --card: #1b222b;
+        --text: #f3f5f7;
+        --muted: #b0b8c0;
+        --accent: #7dcea0;
+        --line: #2c3541;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      height: 100%;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100%;
+      margin: 0;
+      padding: 1.5rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+    }
+
+    main {
+      width: min(100%, 28rem);
+      padding: 2.5rem 1.5rem 1.25rem;
+      text-align: center;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 8vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--accent);
+    }
+
+    .subtitle {
+      margin: 0.75rem 0 0;
+      font-size: 1.125rem;
+      font-weight: 600;
+    }
+
+    p {
+      margin: 1rem 0 0;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hello World</h1>
+    <p class="subtitle">Live Cursor App #2</p>
+    <p>This is a test page for the publish flow.</p>
+    <footer>Build date: 2026-12-15</footer>
+  </main>
+</body>
+</html>
